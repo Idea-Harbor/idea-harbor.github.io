@@ -1,0 +1,13 @@
+{
+  "name": "idea-harbor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test, refine, and validate ideas with simulated market research.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test *.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
